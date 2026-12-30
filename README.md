@@ -1,6 +1,6 @@
 # Hi, I'm Hamit 👋
 
-Networks & Telecommunications student interested in mobile networks, cybersecurity and Python development.
+Network engineer interested in network security, cybersecurity and computer networks.
 
 ## Projects
 
